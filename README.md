@@ -26,21 +26,7 @@
 
 A Streamlit application that simulates a full-service legal team using multiple AI agents to analyze legal documents and provide comprehensive legal insights. Each agent represents a different legal specialist role, from research and contract analysis to strategic planning, working together to provide thorough legal analysis and recommendations.
 
-## 🎬 Demo (What it looks like)
 
-<div align="center">
-
-<!-- Replace the link below with your own demo GIF or screenshot -->
-<img src="https://dummyimage.com/960x540/eeeeee/111111&text=Upload+PDF+%7C+Pick+Analysis+%7C+Get+Insights" alt="AI Legal Agent Team Demo" width="75%"/>
-
-<p>
-  <em>Tip: Add a GIF or screenshot here to wow visitors! 🌟</em>
-  <br/>
-  <a href="#how-to-run"><img src="https://img.shields.io/badge/Run-App-00C853?style=for-the-badge&logo=streamlit&logoColor=white" alt="Run App"></a>
-  <a href="#-super-simple-setup-so-easy-a-5%E2%80%91year%E2%80%91old-can-follow"><img src="https://img.shields.io/badge/Setup-Guide-2962FF?style=for-the-badge" alt="Setup Guide"></a>
-</p>
-
-</div>
 
 ## 🗂️ Table of Contents
 - [Features](#features)
